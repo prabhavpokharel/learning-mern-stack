@@ -1,0 +1,7 @@
+# list of file and folder that does not needed to  be uploaded to github
+
+.env
+
+node_modules
+
+public

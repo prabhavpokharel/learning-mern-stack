@@ -1,0 +1,14 @@
+const express = require('express') // importing express module
+require('dotenv').config() // importing dotenv module to use environment variables
+
+const app = express()
+// const port = 5000; // defining the port number
+const port = process.env.PORT // defining the port number from environment variable
+
+const testRoutes = require('./routes/testRoutes') // importing the testRoutes module
+
+app.use('/', testRoutes) // using the testRoutes module for the root path
+
+app.listen(port, () => {
+    console.log(`Server is running on port ${port}`); // logging the server status
+});
