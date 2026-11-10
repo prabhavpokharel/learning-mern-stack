@@ -7,3 +7,6 @@ exports.secondFunction = (request, response) => {
 }
 
 // module.exports -> default export
+
+// response.send(data) -> sends the data as a response to the client
+// response.json({"KEY": "VALUE"}) -> sends the data as a JSON response to the client

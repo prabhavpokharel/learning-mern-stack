@@ -1,5 +1,6 @@
 const express = require('express') // importing express module
 require('dotenv').config() // importing dotenv module to use environment variables
+require('./db/connection') // importing the database connection module
 
 const app = express()
 // const port = 5000; // defining the port number
