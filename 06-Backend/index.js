@@ -13,6 +13,7 @@ app.use(express.json())
 
 app.use(testRoutes) // using the testRoutes module for the root path
 app.use(categoryRoute)
+// app.use('/category' , categoryRoute)
 
 app.listen(port, () => {
     console.log(`Server is running on port ${port}`); // logging the server status
