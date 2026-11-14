@@ -7,8 +7,12 @@ const app = express()
 const port = process.env.PORT // defining the port number from environment variable
 
 const testRoutes = require('./routes/testRoutes') // importing the testRoutes module
+const categoryRoute = require('./routes/categoryRoutes')
 
-app.use('/', testRoutes) // using the testRoutes module for the root path
+app.use(express.json())
+
+app.use(testRoutes) // using the testRoutes module for the root path
+app.use(categoryRoute)
 
 app.listen(port, () => {
     console.log(`Server is running on port ${port}`); // logging the server status
