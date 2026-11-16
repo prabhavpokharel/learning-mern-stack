@@ -8,12 +8,14 @@ const port = process.env.PORT // defining the port number from environment varia
 
 const testRoutes = require('./routes/testRoutes') // importing the testRoutes module
 const categoryRoute = require('./routes/categoryRoutes')
+const productRoute = require('./routes/productRoutes')
 
 app.use(express.json())
 
 app.use(testRoutes) // using the testRoutes module for the root path
-app.use(categoryRoute)
-// app.use('/category' , categoryRoute)
+// app.use(categoryRoute)
+app.use('/category' , categoryRoute)
+app.use('/product', productRoute)
 
 app.listen(port, () => {
     console.log(`Server is running on port ${port}`); // logging the server status

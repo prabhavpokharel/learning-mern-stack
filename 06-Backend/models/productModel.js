@@ -24,8 +24,7 @@ const productSchema = new mongoose.Schema ({
         default: 1
     },
     product_image: {
-        type: String,
-        required: true
+        type: String
     },
     category: {
         type: ObjectId,
